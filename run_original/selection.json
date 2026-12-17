@@ -1,0 +1,61 @@
+{
+  "listed": [
+    [
+      "[Neural Theory-of-Mind Networks]: Spontaneous High-Order Generalization in Neural Theory-of-Mind Networks. ArXiv. 2025",
+      "https://arxiv.org/abs/2509.25343"
+    ],
+    [
+      "[DeepMath-103K]: DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning. ICLR 2026",
+      "https://arxiv.org/abs/2504.11456"
+    ],
+    [
+      "[Overthinking]: Do NOT Think That Much for 2+3=? On the Overthinking of o1-Like LLMs. ICML.2025",
+      "https://arxiv.org/abs/2412.21187"
+    ],
+    [
+      "[Chain-of-Embedding]: Latent Space Chain-of-Embedding Enables Output-free LLM Self-Evaluation. ICLR.2025",
+      "https://arxiv.org/abs/2410.13640"
+    ],
+    [
+      "[Human-like Machine Translation]: Exploring Human-Like Translation Strategy with Large Language Models. TACL.2024",
+      "https://arxiv.org/abs/2305.04118"
+    ]
+  ],
+  "selected": [
+    {
+      "match": "DeepMath",
+      "topic": "数学推理训练资源",
+      "aliases": "DeepMath(?:[-– ]?103K)?(?![-–]Zero)",
+      "bibliography": "deepmath-103k",
+      "kind": "data",
+      "published": "2025-04-15",
+      "id": "W4416052877",
+      "title": "DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning",
+      "author_ids": [
+        "https://openalex.org/A5092013127"
+      ],
+      "listed_as": "[DeepMath-103K]: DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning. ICLR 2026",
+      "doi": "10.48550/arxiv.2504.11456",
+      "landing": "https://arxiv.org/abs/2504.11456",
+      "pdf": "https://arxiv.org/pdf/2504.11456"
+    },
+    {
+      "match": "Human-like Machine Translation",
+      "topic": "机器翻译方法",
+      "aliases": "(?i:Multi[- ]Aspect Prompting and Selection)|\\bMAPS\\b",
+      "bibliography": "exploring human-like translation strategy",
+      "kind": "method",
+      "published": "2023-05-07",
+      "doi": "10.1162/tacl_a_00642",
+      "pdf": "https://aclanthology.org/2024.tacl-1.13.pdf",
+      "priority_title": "translat|self.refin",
+      "id": "W4392616472",
+      "title": "Exploring Human-Like Translation Strategy with Large Language Models",
+      "author_ids": [
+        "https://openalex.org/A5100431149"
+      ],
+      "listed_as": "[Human-like Machine Translation]: Exploring Human-Like Translation Strategy with Large Language Models. TACL.2024",
+      "landing": "https://arxiv.org/abs/2305.04118"
+    }
+  ]
+}

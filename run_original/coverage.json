@@ -1,0 +1,29 @@
+{
+  "W4416052877": {
+    "open_alex_oa": 361,
+    "pool": 20,
+    "sample": 12,
+    "fulltext": 12,
+    "grounded": 9,
+    "positive_auto": 8,
+    "intents": {
+      "介绍或用途待核": 1,
+      "数据复用": 7,
+      "正面描述": 1,
+      "用途未知": 3
+    }
+  },
+  "W4392616472": {
+    "open_alex_oa": 235,
+    "pool": 20,
+    "sample": 12,
+    "fulltext": 11,
+    "grounded": 1,
+    "positive_auto": 0,
+    "intents": {
+      "介绍或用途待核": 1,
+      "用途待核": 4,
+      "用途未知": 7
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "scholar": {
+    "name": "王瑞",
+    "romanized": "Rui Wang",
+    "institution": "上海交通大学",
+    "email": "wangrui12@sjtu.edu.cn",
+    "homepage": "https://wangruinlp.github.io/",
+    "faculty_url": "https://www.cs.sjtu.edu.cn/jiaoshiml/wangrui.html",
+    "publication_heading": "Recent Representative Works"
+  },
+  "scope": {
+    "first_year": 2023,
+    "cutoff": "2026-12-11",
+    "source": "OpenAlex 反向引文与开放版本",
+    "per_work_pool": 20,
+    "per_work_checks": 12,
+    "http_budget": 100,
+    "max_pdf_versions": 3,
+    "max_pdf_pages": 145,
+    "focus": [
+      {
+        "match": "DeepMath",
+        "topic": "数学推理训练资源",
+        "aliases": "DeepMath(?:[-– ]?103K)?(?![-–]Zero)",
+        "bibliography": "deepmath-103k",
+        "kind": "data",
+        "published": "2025-04-15"
+      },
+      {
+        "match": "Human-like Machine Translation",
+        "topic": "机器翻译方法",
+        "aliases": "(?i:Multi[- ]Aspect Prompting and Selection)|\\bMAPS\\b",
+        "bibliography": "exploring human-like translation strategy",
+        "kind": "method",
+        "published": "2023-05-07",
+        "doi": "10.1162/tacl_a_00642",
+        "pdf": "https://aclanthology.org/2024.tacl-1.13.pdf",
+        "priority_title": "translat|self.refin"
+      }
+    ]
+  }
+}

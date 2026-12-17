@@ -1,0 +1,180 @@
+{"event": "cache_hit", "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/wangrui.html", "sha256": "4523c138cb4e49e28417a4cf79a17648290c3f4d71f60d6d9186c0fc1e820d8c"}
+{"event": "faculty_identity_verified", "name": "王瑞", "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/wangrui.html", "listed": 5}
+{"event": "request", "url": "https://api.openalex.org/works/https://doi.org/10.48550/arxiv.2504.11456", "attempt": 1}
+{"event": "fetched", "url": "https://api.openalex.org/works/https://doi.org/10.48550/arxiv.2504.11456", "sha256": "add71da7dc424ffa2813ce13c9544426cb40cd9fbd6b602782941f2f11eea286"}
+{"event": "request", "url": "https://api.openalex.org/works/https://doi.org/10.1162/tacl_a_00642", "attempt": 1}
+{"event": "fetched", "url": "https://api.openalex.org/works/https://doi.org/10.1162/tacl_a_00642", "sha256": "04a47e7d3f236205c99d7b7450d9c257d1cb3907b45f37bb5e812606f2327df1"}
+{"event": "resolve_split_author_ids", "ids": ["https://openalex.org/A5092013127", "https://openalex.org/A5100431149"], "reason": "学院代表作同名作者分散于多个图谱 ID", "action": "核查原作第一页单位和邮箱，不合并图谱档案"}
+{"event": "request", "url": "https://arxiv.org/pdf/2504.11456", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2504.11456", "sha256": "9aa8b416b125bb8ab1c16160c1da9cd01f803c0ee16ecabeb809a4fd9bacf171"}
+{"event": "work_verified", "work": "W4416052877", "url": "https://arxiv.org/pdf/2504.11456", "page": 1}
+{"event": "request", "url": "https://aclanthology.org/2024.tacl-1.13.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://aclanthology.org/2024.tacl-1.13.pdf", "sha256": "d5e71efce3d60778f015aa0db7a8893393431f72ca955a4b3f7137f3d1b22312"}
+{"event": "work_verified", "work": "W4392616472", "url": "https://aclanthology.org/2024.tacl-1.13.pdf", "page": 1}
+{"event": "request", "url": "https://api.openalex.org/works?filter=cites%3AW4416052877%2Cis_oa%3Atrue&sort=cited_by_count%3Adesc&per_page=20&select=id%2Cdisplay_name%2Cpublication_date%2Cdoi%2Cauthorships%2Cbest_oa_location%2Clocations%2Ccited_by_count", "attempt": 1}
+{"event": "fetched", "url": "https://api.openalex.org/works?filter=cites%3AW4416052877%2Cis_oa%3Atrue&sort=cited_by_count%3Adesc&per_page=20&select=id%2Cdisplay_name%2Cpublication_date%2Cdoi%2Cauthorships%2Cbest_oa_location%2Clocations%2Ccited_by_count", "sha256": "e620df505bffabd92ab9c09c035faf7efbbd8d14f69c7195fe37bb0d04b0e57e"}
+{"event": "exclude_date", "work": "W4416052877", "title": "OpenVLThinker: Complex Vision-Language Reasoning via Iterative SFT-RL Cycles", "date": "2025-01-01", "rank": 4}
+{"event": "exclude_date", "work": "W4416052877", "title": "S-GRPO: Early Exit via Reinforcement Learning in Reasoning Models", "date": "2025-01-01", "rank": 8}
+{"event": "exclude_date", "work": "W4416052877", "title": "Improving Data Efficiency for LLM Reinforcement Fine-tuning Through Difficulty-targeted Online Data Selection and Rollout Replay", "date": "2025-01-01", "rank": 14}
+{"event": "exclude_date", "work": "W4416052877", "title": "Enigmata: Scaling Logical Reasoning in Large Language Models with Synthetic Verifiable Puzzles", "date": "2025-01-01", "rank": 17}
+{"event": "request", "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b010241b9f1cdfc7d4c392db899cef86-Paper-Conference.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b010241b9f1cdfc7d4c392db899cef86-Paper-Conference.pdf", "sha256": "49c1a52af384c2b5c76644dd301af6b3215bff969145814e38dc011967cef840"}
+{"event": "expand_context", "evidence": "E01", "first_two_page_hits": 0, "reference_pages": [48, 66], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "request", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "attempt": 1}
+{"event": "fetched", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E01", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E01", "author_count": 50, "matches": [{"name": "Yejin Choi", "role": "ACL Fellow 名录同名匹配", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022"}]}
+{"event": "classify", "evidence": "E01", "status": "已核对正文与文末条目", "intent": "正面描述", "hits": 5}
+{"event": "request", "url": "https://arxiv.org/pdf/2604.13016", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2604.13016", "sha256": "7b43c679b5179aade605a2d9636c6a03e49234e0561bb5245e4de4ca6fcee53a"}
+{"event": "expand_context", "evidence": "E02", "first_two_page_hits": 0, "reference_pages": [20], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E02", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E02", "author_count": 11, "matches": []}
+{"event": "classify", "evidence": "E02", "status": "已核对正文与文末条目", "intent": "数据复用", "hits": 3}
+{"event": "request", "url": "https://arxiv.org/pdf/2509.08827", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2509.08827", "sha256": "5c216bba85f045e9cf9883b750b313534b9f4f03ea4f321bb3d6545efe99454d"}
+{"event": "expand_context", "evidence": "E03", "first_two_page_hits": 0, "reference_pages": [82], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E03", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E03", "author_count": 39, "matches": []}
+{"event": "classify", "evidence": "E03", "status": "已核对正文与文末条目", "intent": "介绍或用途待核", "hits": 3}
+{"event": "request", "url": "https://arxiv.org/pdf/2602.12125", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2602.12125", "sha256": "7035649ce40ec3dae2a8bd19eb177bd9a5d85f29be61482c2a14c8a57e93107a"}
+{"event": "expand_context", "evidence": "E04", "first_two_page_hits": 0, "reference_pages": [11], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E04", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E04", "author_count": 6, "matches": []}
+{"event": "classify", "evidence": "E04", "status": "已核对正文与文末条目", "intent": "数据复用", "hits": 1}
+{"event": "request", "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26e/jin26e.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26e/jin26e.pdf", "sha256": "57cf6b539bf2b782a3ed0435a3ea6ce1cb17da49812507107a19dd7b33c1b9ec"}
+{"event": "expand_context", "evidence": "E05", "first_two_page_hits": 0, "reference_pages": [10], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "classify", "evidence": "E05", "status": "全文已取得，正文锚点未定位", "intent": "用途未知", "hits": 0}
+{"event": "request", "url": "https://arxiv.org/pdf/2506.06122", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2506.06122", "sha256": "be91b85fb2507fc5e40cf2923973af45c876753b5f918a45b2b0b8e5b7152ea0"}
+{"event": "expand_context", "evidence": "E06", "first_two_page_hits": 0, "reference_pages": [14], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E06", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E06", "author_count": 41, "matches": []}
+{"event": "classify", "evidence": "E06", "status": "已核对正文与文末条目", "intent": "数据复用", "hits": 1}
+{"event": "request", "url": "https://arxiv.org/pdf/2510.21618", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2510.21618", "sha256": "fab911fd2ce01617d60b9ed2141f29ff99ff6e4ef1f7c48920c972ae6eecdf21"}
+{"event": "expand_context", "evidence": "E07", "first_two_page_hits": 0, "reference_pages": [9], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E07", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E07", "author_count": 11, "matches": []}
+{"event": "classify", "evidence": "E07", "status": "已核对正文与文末条目", "intent": "数据复用", "hits": 2}
+{"event": "request", "url": "https://arxiv.org/pdf/2605.06614", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2605.06614", "sha256": "e55b880b9564c63f5f791c02f423d41bd356eecc07002f85c6babfce72ee39c6"}
+{"event": "expand_context", "evidence": "E08", "first_two_page_hits": 0, "reference_pages": [12], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E08", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E08", "author_count": 16, "matches": []}
+{"event": "classify", "evidence": "E08", "status": "已核对正文与文末条目", "intent": "数据复用", "hits": 3}
+{"event": "request", "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/52c4a736cd63b3c7bf52011a1f66f3f6-Paper-Conference.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/52c4a736cd63b3c7bf52011a1f66f3f6-Paper-Conference.pdf", "sha256": "2280257546463f5b2194e1638ca6979cbdd509e23f0df1ff96f400782a9842f6"}
+{"event": "expand_context", "evidence": "E09", "first_two_page_hits": 0, "reference_pages": [11], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E09", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E09", "author_count": 9, "matches": [{"name": "Yejin Choi", "role": "ACL Fellow 名录同名匹配", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022"}]}
+{"event": "classify", "evidence": "E09", "status": "已核对正文与文末条目", "intent": "数据复用", "hits": 1}
+{"event": "request", "url": "https://arxiv.org/pdf/2505.23646", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2505.23646", "sha256": "4425f007613e4d74e29a904c3c830a52b33a904ce13658e423b0dbc9beaf3b8f"}
+{"event": "expand_context", "evidence": "E10", "first_two_page_hits": 0, "reference_pages": [10], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "classify", "evidence": "E10", "status": "全文已取得，正文锚点未定位", "intent": "用途未知", "hits": 0}
+{"event": "request", "url": "https://arxiv.org/pdf/2603.11137", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2603.11137", "sha256": "62cfabf1f7a308171bc0d6bfcc4083398b24d4c3c3f9bca70cd0ac970e1a2f9e"}
+{"event": "expand_context", "evidence": "E11", "first_two_page_hits": 1, "reference_pages": [12], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E11", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E11", "author_count": 5, "matches": []}
+{"event": "classify", "evidence": "E11", "status": "已核对正文与文末条目", "intent": "数据复用", "hits": 2}
+{"event": "request", "url": "https://arxiv.org/pdf/2507.16812", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2507.16812", "sha256": "179e68f735a158f47f942ccc2b8586a095631c24a61f84cd8f28deeb5881d4b2"}
+{"event": "expand_context", "evidence": "E12", "first_two_page_hits": 0, "reference_pages": [16], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "classify", "evidence": "E12", "status": "全文已取得，正文锚点未定位", "intent": "用途未知", "hits": 0}
+{"event": "request", "url": "https://api.openalex.org/works?filter=cites%3AW4392616472%2Cis_oa%3Atrue&sort=cited_by_count%3Adesc&per_page=20&select=id%2Cdisplay_name%2Cpublication_date%2Cdoi%2Cauthorships%2Cbest_oa_location%2Clocations%2Ccited_by_count", "attempt": 1}
+{"event": "fetched", "url": "https://api.openalex.org/works?filter=cites%3AW4392616472%2Cis_oa%3Atrue&sort=cited_by_count%3Adesc&per_page=20&select=id%2Cdisplay_name%2Cpublication_date%2Cdoi%2Cauthorships%2Cbest_oa_location%2Clocations%2Ccited_by_count", "sha256": "6de580c7d0729a39b1cf81d995bcd495e737afa9894bdf278be2869470577248"}
+{"event": "exclude_date", "work": "W4392616472", "title": "Prompting PaLM for Translation: Assessing Strategies and Performance", "date": "2023-01-01", "rank": 6}
+{"event": "exclude_date", "work": "W4392616472", "title": "Towards Making the Most of ChatGPT for Machine Translation", "date": "2023-01-01", "rank": 7}
+{"event": "exclude_date", "work": "W4392616472", "title": "ParroT: Translating during Chat using Large Language Models tuned with Human Translation and Feedback", "date": "2023-01-01", "rank": 16}
+{"event": "request", "url": "https://aclanthology.org/2024.emnlp-main.992.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://aclanthology.org/2024.emnlp-main.992.pdf", "sha256": "75103142242de3dd39f28168ad7004a24e9ad7d6d3ba148197c263d09c299600"}
+{"event": "expand_context", "evidence": "E13", "first_two_page_hits": 0, "reference_pages": [], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E13", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E13", "author_count": 9, "matches": []}
+{"event": "classify", "evidence": "E13", "status": "正文锚点已定位，文末映射待核", "intent": "用途待核", "hits": 5}
+{"event": "request", "url": "https://arxiv.org/pdf/2406.06608", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2406.06608", "sha256": "06d9e15bc94457f08dfa24411ced93d626e981a2f805e98b5a0298e906b7c885"}
+{"event": "expand_context", "evidence": "E14", "first_two_page_hits": 0, "reference_pages": [], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E14", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E14", "author_count": 31, "matches": []}
+{"event": "classify", "evidence": "E14", "status": "正文锚点已定位，文末映射待核", "intent": "用途待核", "hits": 3}
+{"event": "request", "url": "https://www.sciencedirect.com/science/article/pii/S2949719123000456/pdf", "attempt": 1}
+{"event": "try_other_public_version", "evidence": "E15", "url": "https://www.sciencedirect.com/science/article/pii/S2949719123000456/pdf", "reason": "HTTP 403"}
+{"event": "stop_missing_fulltext", "evidence": "E15", "status": "全文未取得或不可解析", "intent": "用途未知", "hits": 0}
+{"event": "request", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11783891/pdf/main.pdf", "attempt": 1}
+{"event": "request", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11783891/pdf/main.pdf", "attempt": 2}
+{"event": "try_other_public_version", "evidence": "E16", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11783891/pdf/main.pdf", "reason": "URLError"}
+{"event": "request", "url": "https://arxiv.org/pdf/2404.04925", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2404.04925", "sha256": "5c7bfcc11452bfc0671008fd93b1e2061630358630fe76514931d4be66f8b7d3"}
+{"event": "expand_context", "evidence": "E16", "first_two_page_hits": 1, "reference_pages": [], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E16", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E16", "author_count": 9, "matches": []}
+{"event": "classify", "evidence": "E16", "status": "正文锚点已定位，文末映射待核", "intent": "用途待核", "hits": 2}
+{"event": "request", "url": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.120.pdf", "attempt": 1}
+{"event": "fetched", "url": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.120.pdf", "sha256": "30f082499bd43372dfbb9fd9f8e3bfcbc24088c4bec414e96fef5148f34f68e4"}
+{"event": "expand_context", "evidence": "E17", "first_two_page_hits": 0, "reference_pages": [11], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "classify", "evidence": "E17", "status": "全文已取得，正文锚点未定位", "intent": "用途未知", "hits": 0}
+{"event": "request", "url": "https://arxiv.org/pdf/2405.11804", "attempt": 1}
+{"event": "fetched", "url": "https://arxiv.org/pdf/2405.11804", "sha256": "850053898935d349a80cb54e42a0699a867b28575499a173afdd8a9c5a79b3d4"}
+{"event": "expand_context", "evidence": "E18", "first_two_page_hits": 0, "reference_pages": [14], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "classify", "evidence": "E18", "status": "全文已取得，正文锚点未定位", "intent": "用途未知", "hits": 0}
+{"event": "request", "url": "https://aclanthology.org/2025.findings-naacl.218.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://aclanthology.org/2025.findings-naacl.218.pdf", "sha256": "a6bf667c9e00a68a4c573f4562e7cb7cf039ae3987132ec7589b3393ef7b449c"}
+{"event": "expand_context", "evidence": "E19", "first_two_page_hits": 0, "reference_pages": [6], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "classify", "evidence": "E19", "status": "全文已取得，正文锚点未定位", "intent": "用途未知", "hits": 0}
+{"event": "request", "url": "https://aclanthology.org/2024.acl-long.226.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://aclanthology.org/2024.acl-long.226.pdf", "sha256": "6026a437561f6359f184665d8d7cc2a5e8ce62f50a22ea16e2d9436638d5aa93"}
+{"event": "expand_context", "evidence": "E20", "first_two_page_hits": 0, "reference_pages": [], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "classify", "evidence": "E20", "status": "全文已取得，正文锚点未定位", "intent": "用途未知", "hits": 0}
+{"event": "request", "url": "https://aclanthology.org/2024.wmt-1.123.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://aclanthology.org/2024.wmt-1.123.pdf", "sha256": "f18134aeb4e39a45fafebdb36877b6a519bfe59b674668f4a87c262f77209c9f"}
+{"event": "expand_context", "evidence": "E21", "first_two_page_hits": 0, "reference_pages": [], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E21", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E21", "author_count": 4, "matches": []}
+{"event": "classify", "evidence": "E21", "status": "正文锚点已定位，文末映射待核", "intent": "用途待核", "hits": 8}
+{"event": "request", "url": "https://ieeexplore.ieee.org/ielx8/6287639/10380310/10737082.pdf?arnumber=10737082", "attempt": 1}
+{"event": "fetched", "url": "https://ieeexplore.ieee.org/ielx8/6287639/10380310/10737082.pdf?arnumber=10737082", "sha256": "7c69a3a8c74f7975b0dc57791917b76d6e6723e02f70a3b9d70530962cb23908"}
+{"event": "expand_context", "evidence": "E22", "first_two_page_hits": 0, "reference_pages": [27], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "cache_hit", "url": "https://www.aclweb.org/portal/content/acl-fellows-2022", "sha256": "8411c475af38033de97909c246a5097dbd9f7c11e6066dfd6b2a8522c8207c5c"}
+{"event": "request", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "attempt": 1}
+{"event": "honor_source_unavailable", "evidence": "E22", "url": "https://www.aclweb.org/aclwiki/ACL_Fellows", "reason": "HTTP 418"}
+{"event": "verify_citing_authors", "evidence": "E22", "author_count": 6, "matches": []}
+{"event": "classify", "evidence": "E22", "status": "已核对正文与文末条目", "intent": "介绍或用途待核", "hits": 2}
+{"event": "request", "url": "https://aclanthology.org/2024.acl-long.65.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://aclanthology.org/2024.acl-long.65.pdf", "sha256": "4a4b48d4807c8069eeb9de8f046b849eb35c098c99569cf6833fe91c0bcc36ff"}
+{"event": "expand_context", "evidence": "E23", "first_two_page_hits": 0, "reference_pages": [13], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "classify", "evidence": "E23", "status": "全文已取得，正文锚点未定位", "intent": "用途未知", "hits": 0}
+{"event": "request", "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/4990dad2c1696224de42573d0222554a-Paper-Conference.pdf", "attempt": 1}
+{"event": "fetched", "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/4990dad2c1696224de42573d0222554a-Paper-Conference.pdf", "sha256": "860a115991bf00fb8d5496f28d6fc6a8da6cad12197e22107323957c96d33a9d"}
+{"event": "expand_context", "evidence": "E24", "first_two_page_hits": 0, "reference_pages": [], "reason": "首页与引言不足以判定用途", "action": "检查实验、数据与附录"}
+{"event": "classify", "evidence": "E24", "status": "全文已取得，正文锚点未定位", "intent": "用途未知", "hits": 0}
+{"event": "finished", "http_calls": 47, "offline": false}

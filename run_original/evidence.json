@@ -1,0 +1,974 @@
+[
+  {
+    "id": "E01",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W4416131312",
+    "rank": 1,
+    "title": "OpenThoughts: Data Recipes for Reasoning Models",
+    "date": "2026-04-20",
+    "link": "https://doi.org/10.48550/arxiv.2506.04178",
+    "version": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b010241b9f1cdfc7d4c392db899cef86-Paper-Conference.pdf",
+    "authors": [
+      "Etash Guha",
+      "Ryan Marten",
+      "Sedrick Scott Keh",
+      "Negin Raoof",
+      "Georgios Smyrnis",
+      "Hritik Bansal",
+      "Marianna Nezhurina",
+      "Jean Mercat",
+      "Vu, Trung",
+      "Zayne Sprague",
+      "Ashima Suvarna",
+      "Benjamin Feuer",
+      "Liangyu Chen",
+      "Zaid Hussain Khan",
+      "Eric A. Frankel",
+      "Sachin Grover",
+      "Caroline Choi",
+      "Niklas Muennighoff",
+      "Su, Shiye",
+      "Wanjia Zhao",
+      "John Jeongseok Yang",
+      "Shreyas Pimpalgaonkar",
+      "Kartik Sharma",
+      "Charlie Cheng-Jie Ji",
+      "Deng, Yichuan",
+      "Pratt, Sarah",
+      "Vivek Ramanujan",
+      "Jon Saad-Falcon",
+      "Jeffrey Li",
+      "Achal Dave",
+      "Alon Albalak",
+      "Kushal Arora",
+      "Blake Wulfe",
+      "Chinmay Hegde",
+      "Greg Durrett",
+      "Sewoong Oh",
+      "Mohit Bansal",
+      "Saadia Gabriel",
+      "Aditya Grover",
+      "Kai‐Wei Chang",
+      "Vaishaal Shankar",
+      "Aaron Gokaslan",
+      "Mike A. Merrill",
+      "Tatsunori Hashimoto",
+      "Yejin Choi",
+      "Jenia Jitsev",
+      "Reinhard Heckel",
+      "Maheswaran Sathiamoorthy",
+      "Alexandros G. Dimakis",
+      "Ludwig Schmidt"
+    ],
+    "honors": [
+      {
+        "name": "Yejin Choi",
+        "role": "ACL Fellow 名录同名匹配",
+        "url": "https://www.aclweb.org/portal/content/acl-fellows-2022"
+      }
+    ],
+    "status": "已核对正文与文末条目",
+    "intent": "正面描述",
+    "hits": [
+      {
+        "intent": "正面描述",
+        "page": 3,
+        "quote": "high-quality prompts. In practice, many reasoning projects (e.g., DeepMath-103K (He et al., 2025c), OpenR1 (Face, 2025), and Nvidia"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 13,
+        "quote": "Wang, Zhaopeng Tu, Haitao Mi, and Dong Yu. Deepmath-103k: A large-scale, challenging, decontaminated, and verifiable mathematical dataset for"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 14,
+        "quote": "Wang, Zhaopeng Tu, Haitao Mi, and Dong Yu. Deepmath-103k: A large-scale, challenging, decontaminated, and verifiable mathematical dataset for"
+      }
+    ],
+    "reference_pages": [
+      48,
+      66
+    ],
+    "body_hits": 5
+  },
+  {
+    "id": "E02",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W7154505894",
+    "rank": 2,
+    "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+    "date": "2026-11-01",
+    "link": "https://doi.org/10.48550/arxiv.2604.13016",
+    "version": "https://arxiv.org/pdf/2604.13016",
+    "authors": [
+      "Yaxuan Li",
+      "Yuxin Zuo",
+      "Bingxiang He",
+      "Jinqian Zhang",
+      "Chaojun Xiao",
+      "Cheng Qian",
+      "Tianyu Yu",
+      "Huan-ang Gao",
+      "Wenkai Yang",
+      "Zhiyuan Liu",
+      "Ning Ding"
+    ],
+    "honors": [],
+    "status": "已核对正文与文末条目",
+    "intent": "数据复用",
+    "hits": [
+      {
+        "intent": "数据复用",
+        "page": 7,
+        "quote": "to Qwen3-4B (Non-thinking) on a 57K subset of DeepMath [He et al., 2025c]. In both settings, the key"
+      },
+      {
+        "intent": "数据复用",
+        "page": 13,
+        "quote": "teacher’s RL training datasets) and a subset of DeepMath, deduplicated against DAPO-Math-17K (see Appendix C.3). This design tests"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 13,
+        "quote": "1.5 3.0 4.5 6.0 7.5 Student Entropy Deduplicated DeepMath DAPO-Math-17K (Teacher Prompt) Figure 10| Effect of prompt content"
+      }
+    ],
+    "reference_pages": [
+      20
+    ],
+    "body_hits": 3
+  },
+  {
+    "id": "E03",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W4417080162",
+    "rank": 3,
+    "title": "A Survey of Reinforcement Learning for Large Reasoning Models",
+    "date": "2025-09-10",
+    "link": "https://doi.org/10.48550/arxiv.2509.08827",
+    "version": "https://arxiv.org/pdf/2509.08827",
+    "authors": [
+      "Kaiyan Zhang",
+      "Yuxin Zuo",
+      "Bingxiang He",
+      "Youbang Sun",
+      "Runze Liu",
+      "Che Jiang",
+      "Yu‐Chen Fan",
+      "Kai Tian",
+      "Guoli Jia",
+      "Pengfei Li",
+      "Yu Fu",
+      "Xingtai Lv",
+      "Yuchen Zhang",
+      "Sihang Zeng",
+      "Shang Qu",
+      "Haozhan Li",
+      "Shijie Wang",
+      "Yuru Wang",
+      "Xinwei Long",
+      "Fangfu Liu",
+      "Xiangyang Xu",
+      "Jiaze Ma",
+      "Xuekai Zhu",
+      "Ermo Hua",
+      "Yihao Liu",
+      "Zonglin Li",
+      "Huayu Chen",
+      "Xiaoye Qu",
+      "Yafu Li",
+      "Weize Chen",
+      "Z. Y. Yuan",
+      "Junqi Gao",
+      "Li Dong",
+      "Zhiyuan Ma",
+      "Ganqu Cui",
+      "Zhiyuan Liu",
+      "Biqing Qi",
+      "Ning Ding",
+      "Bowen Zhou"
+    ],
+    "honors": [],
+    "status": "已核对正文与文末条目",
+    "intent": "介绍或用途待核",
+    "hits": [
+      {
+        "intent": "介绍或用途待核",
+        "page": 39,
+        "quote": "al., 2025d], Big-MATH [Albalak et al., 2025], and DeepMath [He et al., 2025h] deliver reliable solution trajectories suitable"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 40,
+        "quote": "Q-C-A Distil/github 2025.03 Light-R1 79.4k Q-C-A Merge 2025.04 DeepMath 103k Q-C-A Distil&Anno/github 2025.04 OpenMathReasoning 5.5M Q-C-A Distil/github 2025.07"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 82,
+        "quote": "Wang, Linfeng Song, Dian Yu, ZhenwenLiang, WenxuanWang, etal. Deepmath-103k: Alarge-scale, challenging, decontaminated, and verifiable mathematical dataset for advancing"
+      }
+    ],
+    "reference_pages": [
+      82
+    ],
+    "body_hits": 3
+  },
+  {
+    "id": "E04",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W7128819059",
+    "rank": 5,
+    "title": "Learning beyond Teacher: Generalized On-Policy Distillation with Reward Extrapolation",
+    "date": "2026-02-12",
+    "link": "https://doi.org/10.48550/arxiv.2602.12125",
+    "version": "https://arxiv.org/pdf/2602.12125",
+    "authors": [
+      "Wenkai Yang",
+      "Weijie Liu",
+      "Ruobing Xie",
+      "Kai Yang",
+      "Saiyong Yang",
+      "Yankai Lin"
+    ],
+    "honors": [],
+    "status": "已核对正文与文末条目",
+    "intent": "数据复用",
+    "hits": [
+      {
+        "intent": "数据复用",
+        "page": 6,
+        "quote": "Qwen3-4B-Non-Thinking on domain-specific data. Training Datasets.We filter the DeepMath (He et al., 2025) dataset to select 57K samples"
+      }
+    ],
+    "reference_pages": [
+      11
+    ],
+    "body_hits": 1
+  },
+  {
+    "id": "E05",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W7134813685",
+    "rank": 6,
+    "title": "Entropy-Aware On-Policy Distillation of Language Models",
+    "date": "2026-09-29",
+    "link": "https://doi.org/10.48550/arxiv.2603.07079",
+    "version": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26e/jin26e.pdf",
+    "authors": [
+      "Woogyeol Jin",
+      "Taywon Min",
+      "Yongjin Yang",
+      "Dennis Wei",
+      "Yi Zhou",
+      "Swanand Kadhe",
+      "Nathalie Baracaldo",
+      "Kimin Lee"
+    ],
+    "honors": [],
+    "status": "全文已取得，正文锚点未定位",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [
+      10
+    ],
+    "body_hits": 0
+  },
+  {
+    "id": "E06",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W4417097658",
+    "rank": 7,
+    "title": "Reinforcement Learning Optimization for Large-Scale Learning: An Efficient and User-Friendly Scaling Library",
+    "date": "2025-06-06",
+    "link": "https://doi.org/10.48550/arxiv.2506.06122",
+    "version": "https://arxiv.org/pdf/2506.06122",
+    "authors": [
+      "Weixun Wang",
+      "Shaopan Xiong",
+      "Gengru Chen",
+      "Wei Gao",
+      "Sheng Guo",
+      "Yancheng He",
+      "Ju Huang",
+      "Jiaheng Liu",
+      "Zhendong Li",
+      "Xiaoyang Li",
+      "Zichen Liu",
+      "Haizhou Zhao",
+      "Dakai An",
+      "Lunxi Cao",
+      "Qiyang Cao",
+      "Wanxi Deng",
+      "Feilei Du",
+      "Yiliang Gu",
+      "Jiahe Li",
+      "Xiang Li",
+      "Mingjie Liu",
+      "Yijia Luo",
+      "Zihe Liu",
+      "Yadao Wang",
+      "Pei Wang",
+      "Tianyuan Wu",
+      "Yanan Wu",
+      "Yuheng Zhao",
+      "Shuaibing Zhao",
+      "Jin Yang",
+      "Siran Yang",
+      "Yingshui Tan",
+      "Huimin Yi",
+      "Yuchi Xu",
+      "Yujin Yuan",
+      "Xingyao Zhang",
+      "Lin Qu",
+      "Wenbo Su",
+      "Wei Wang",
+      "Jiamang Wang",
+      "Bo Zheng"
+    ],
+    "honors": [],
+    "status": "已核对正文与文末条目",
+    "intent": "数据复用",
+    "hits": [
+      {
+        "intent": "数据复用",
+        "page": 8,
+        "quote": "established sources across three domains: (1) Math domain: DeepMath-103K (He et al., 2025), from which 8"
+      }
+    ],
+    "reference_pages": [
+      14
+    ],
+    "body_hits": 1
+  },
+  {
+    "id": "E07",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W7156049312",
+    "rank": 9,
+    "title": "DeepAgent: A General Reasoning Agent with Scalable Toolsets",
+    "date": "2026-04-12",
+    "link": "https://doi.org/10.1145/3774904.3792460",
+    "version": "https://arxiv.org/pdf/2510.21618",
+    "authors": [
+      "Xiaoxi Li",
+      "Wenxiang Jiao",
+      "Jiarui Jin",
+      "Guanting Dong",
+      "Jiajie Jin",
+      "Yinuo Wang",
+      "Hao Wang",
+      "Yutao Zhu",
+      "Ji-Rong Wen",
+      "Lu Yuan",
+      "Zhicheng Dou"
+    ],
+    "honors": [],
+    "status": "已核对正文与文末条目",
+    "intent": "数据复用",
+    "hits": [
+      {
+        "intent": "数据复用",
+        "page": 4,
+        "quote": "[50]. Lastly, to improvemathematical reasoningwith code, we use DeepMath [11]. Further details are available in Appendix A.1. Tool"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 11,
+        "quote": "Mathematical Reasoning: We collect 0.9k problems from the DeepMath dataset [11] to strengthen the model’s ability to use"
+      }
+    ],
+    "reference_pages": [
+      9
+    ],
+    "body_hits": 2
+  },
+  {
+    "id": "E08",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W7160592713",
+    "rank": 10,
+    "title": "SkillOS: Learning Skill Curation for Self-Evolving Agents",
+    "date": "2026-05-07",
+    "link": "https://doi.org/10.48550/arxiv.2605.06614",
+    "version": "https://arxiv.org/pdf/2605.06614",
+    "authors": [
+      "Siru Ouyang",
+      "Jun Yan",
+      "Yanfei Chen",
+      "Rujun Han",
+      "Zifeng Wang",
+      "Bhavana Dalvi Mishra",
+      "Rui Meng",
+      "Chun-Liang Li",
+      "Yizhu Jiao",
+      "Kaiwen Zha",
+      "Maohao Shen",
+      "Vishy Tirumalashetty",
+      "George Lee",
+      "Jiawei Han",
+      "Tomas Pfister",
+      "Chen-Yu Lee"
+    ],
+    "honors": [],
+    "status": "已核对正文与文末条目",
+    "intent": "数据复用",
+    "hits": [
+      {
+        "intent": "数据复用",
+        "page": 6,
+        "quote": "et al., 2024). Training data are constructed from DeepMath-103k (He et al., 2026a), where we randomly sample a"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 25,
+        "quote": "we evaluate on the 500 held-out test instructions. DeepMath-103K DeepMath-103K (He et al., 2026a) is a large-scale, decontaminated"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 25,
+        "quote": "evaluate on the 500 held-out test instructions. DeepMath-103K DeepMath-103K (He et al., 2026a) is a large-scale, decontaminated mathematical"
+      }
+    ],
+    "reference_pages": [
+      12
+    ],
+    "body_hits": 3
+  },
+  {
+    "id": "E09",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W4414977868",
+    "rank": 11,
+    "title": "In-the-Flow Agentic System Optimization for Effective Planning and Tool Use",
+    "date": "2026-04-20",
+    "link": "https://doi.org/10.48550/arxiv.2510.05592",
+    "version": "https://proceedings.iclr.cc/paper_files/paper/2026/file/52c4a736cd63b3c7bf52011a1f66f3f6-Paper-Conference.pdf",
+    "authors": [
+      "Li, Zhuofeng",
+      "Zhang, Haoxiang",
+      "Han, Seungju",
+      "Liu, Sheng",
+      "Jianwen Xie",
+      "Yu Zhang",
+      "Yejin Choi",
+      "James Zou",
+      "Lu, Pan"
+    ],
+    "honors": [
+      {
+        "name": "Yejin Choi",
+        "role": "ACL Fellow 名录同名匹配",
+        "url": "https://www.aclweb.org/portal/content/acl-fellows-2022"
+      }
+    ],
+    "status": "已核对正文与文末条目",
+    "intent": "数据复用",
+    "hits": [
+      {
+        "intent": "数据复用",
+        "page": 6,
+        "quote": "data from Search-R1 (Jin et al., 2025) and DeepMath (He et al., 2025) as training data, which provides"
+      }
+    ],
+    "reference_pages": [
+      11
+    ],
+    "body_hits": 1
+  },
+  {
+    "id": "E10",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W4416612974",
+    "rank": 12,
+    "title": "Are Reasoning Models More Prone to Hallucination?",
+    "date": "2025-05-29",
+    "link": "https://doi.org/10.48550/arxiv.2505.23646",
+    "version": "https://arxiv.org/pdf/2505.23646",
+    "authors": [
+      "Zijun Yao",
+      "Yantao Liu",
+      "Yanxu Chen",
+      "Jianhui Chen",
+      "Junfeng Fang",
+      "Lei Hou",
+      "Juanzi Li",
+      "Tat‐Seng Chua"
+    ],
+    "honors": [],
+    "status": "全文已取得，正文锚点未定位",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [
+      10
+    ],
+    "body_hits": 0
+  },
+  {
+    "id": "E11",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W7135174508",
+    "rank": 13,
+    "title": "Scaling Reasoning Efficiently via Relaxed On-Policy Distillation",
+    "date": "2026-03-11",
+    "link": "https://doi.org/10.48550/arxiv.2603.11137",
+    "version": "https://arxiv.org/pdf/2603.11137",
+    "authors": [
+      "Jongwoo Ko",
+      "Sara Abdali",
+      "Young J. Kim",
+      "Tianyi Chen",
+      "Pashmina Cameron"
+    ],
+    "honors": [],
+    "status": "已核对正文与文末条目",
+    "intent": "数据复用",
+    "hits": [
+      {
+        "intent": "数据复用",
+        "page": 2,
+        "quote": "26 28 30 32 34AIME-25 Accuracy (Pass@1) ProRL DeepMath-1.5B Still-3-1.5B-Preview DeepScaleR-1.5B-Preview Standard OPD REOPOLD ×6.7 Sample Efficiency ×12.0"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 7,
+        "quote": ">6.7× efficiency gain. It surpasses DeepScaleR-1.5B-Preview [44] and DeepMath-1.5B [ 21] even earlier at 300 steps ( >12×"
+      }
+    ],
+    "reference_pages": [
+      12
+    ],
+    "body_hits": 2
+  },
+  {
+    "id": "E12",
+    "target": "W4416052877",
+    "citing_id": "https://openalex.org/W4417440793",
+    "rank": 15,
+    "title": "MegaScience: Pushing the Frontiers of Post-Training Datasets for Science Reasoning",
+    "date": "2025-07-22",
+    "link": "https://doi.org/10.48550/arxiv.2507.16812",
+    "version": "https://arxiv.org/pdf/2507.16812",
+    "authors": [
+      "Run-Ze Fan",
+      "Zengzhi Wang",
+      "Pengfei Liu"
+    ],
+    "honors": [],
+    "status": "全文已取得，正文锚点未定位",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [
+      16
+    ],
+    "body_hits": 0
+  },
+  {
+    "id": "E13",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4404782209",
+    "rank": 1,
+    "title": "Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+    "date": "2024-01-01",
+    "link": "https://doi.org/10.18653/v1/2024.emnlp-main.992",
+    "version": "https://aclanthology.org/2024.emnlp-main.992.pdf",
+    "authors": [
+      "Tian Liang",
+      "Zhiwei He",
+      "Wenxiang Jiao",
+      "Xing Wang",
+      "Yan Wang",
+      "Rui Wang",
+      "Yujiu Yang",
+      "Shuming Shi",
+      "Zhaopeng Tu"
+    ],
+    "honors": [],
+    "status": "正文锚点已定位，文末映射待核",
+    "intent": "用途待核",
+    "hits": [
+      {
+        "intent": "实验基线",
+        "page": 4,
+        "quote": "include other baseline methods individually, namely, Rerank and MAPS for Common MT, CoT and Self- Consistency for Counter-Intuitive"
+      },
+      {
+        "intent": "实验基线",
+        "page": 5,
+        "quote": "performance on Common MT. Note that Rerank and MAPS use the external quality estimation tool to select the"
+      },
+      {
+        "intent": "实验基线",
+        "page": 5,
+        "quote": "more accurately. Table 1 presents the experimental results. MAPS and Self-Reflec achieve improvements over baseline GPT-3.5-Turbo. Remarkably, our"
+      }
+    ],
+    "reference_pages": [],
+    "body_hits": 5
+  },
+  {
+    "id": "E14",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4399597451",
+    "rank": 2,
+    "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques",
+    "date": "2024-06-06",
+    "link": "https://doi.org/10.48550/arxiv.2406.06608",
+    "version": "https://arxiv.org/pdf/2406.06608",
+    "authors": [
+      "Sander Schulhoff",
+      "Michael Ilie",
+      "Nishant Balepur",
+      "Konstantine Kahadze",
+      "Amanda Liu",
+      "Chenglei Si",
+      "Yinheng Li",
+      "Aayush Gupta",
+      "HyoJung Han",
+      "Sevien Schulhoff",
+      "Pranav S. Dulepet",
+      "Saurav Vidyadhara",
+      "Dayeon Ki",
+      "Sweta Agrawal",
+      "Chau Pham",
+      "Gerson C. Kroiz",
+      "Feileen Li",
+      "Hudson Tao",
+      "Ashay Srivastava",
+      "Hevander Da Costa",
+      "Saloni Gupta",
+      "Megan L. Rogers",
+      "Inna Goncearenco",
+      "Giuseppe Sarli",
+      "Igor I. Galynker",
+      "Denis Peskoff",
+      "Marine Jacinthe Carpuat",
+      "Jules White",
+      "Shyamal Anadkat",
+      "Alexander Hoyle",
+      "Philip Resnik"
+    ],
+    "honors": [],
+    "status": "正文锚点已定位，文末映射待核",
+    "intent": "用途待核",
+    "hits": [
+      {
+        "intent": "介绍或用途待核",
+        "page": 21,
+        "quote": "Translation 3.1.4 Chain-of-Dictionary 3.1.4 DecoMT 3.1.4 DiPMT 3.1.4 MAPS 3.1.4 Translate First Prompting 3.1 External MT Systems 3.1"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 21,
+        "quote": "techniques are important more broadly for multilingual prompting. Multi-Aspect Prompting and Selection (MAPS) (He et al., 2023b) mimics"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 21,
+        "quote": "for multilingual prompting. Multi-Aspect Prompting and Selection (MAPS) (He et al., 2023b) mimics the human translation process, which"
+      }
+    ],
+    "reference_pages": [],
+    "body_hits": 3
+  },
+  {
+    "id": "E15",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4389977189",
+    "rank": 3,
+    "title": "A survey of GPT-3 family large language models including ChatGPT and GPT-4",
+    "date": "2023-12-19",
+    "link": "https://doi.org/10.1016/j.nlp.2023.100048",
+    "version": "",
+    "authors": [
+      "Katikapalli Subramanyam Kalyan"
+    ],
+    "honors": [],
+    "status": "全文未取得或不可解析",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [],
+    "body_hits": 0
+  },
+  {
+    "id": "E16",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4406241919",
+    "rank": 4,
+    "title": "A survey of multilingual large language models",
+    "date": "2025-01-01",
+    "link": "https://doi.org/10.1016/j.patter.2024.101118",
+    "version": "https://arxiv.org/pdf/2404.04925",
+    "authors": [
+      "Libo Qin",
+      "Qiguang Chen",
+      "Yuhang Zhou",
+      "Cheng Zhi",
+      "Yinghui Li",
+      "Lizi Liao",
+      "Min Li",
+      "Wanxiang Che",
+      "Philip S. Yu"
+    ],
+    "honors": [],
+    "status": "正文锚点已定位，文末映射待核",
+    "intent": "用途待核",
+    "hits": [
+      {
+        "intent": "介绍或用途待核",
+        "page": 2,
+        "quote": "BUFFET XLT Self-Translate Chain-of-Dict Trans-En DecoMT AggSrc CoDec MAPS MKG X-InSTA CLP\\CLSP kNN-MTXRICL XGLM mGPT Mistral Skywork VCT"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 4,
+        "quote": "Winata et al. (2023b), Garcia et al. (2023), MAPS (He et al., 2023b), MKG (Zhang et al., 2023d),"
+      }
+    ],
+    "reference_pages": [],
+    "body_hits": 2
+  },
+  {
+    "id": "E17",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W7131787185",
+    "rank": 10,
+    "title": "A Paradigm Shift: The Future of Machine Translation Lies with Large Language Models",
+    "date": "2024-05-01",
+    "link": "https://doi.org/10.63317/3dqcen72ckgz",
+    "version": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.120.pdf",
+    "authors": [
+      "Chenyang Lyu",
+      "Zefeng Du",
+      "Jitao Xu",
+      "Yitao Duan",
+      "Minghao Wu",
+      "Teresa Lynn",
+      "Alham Fikri Aji",
+      "Derek F. Wong",
+      "Longyue Wang"
+    ],
+    "honors": [],
+    "status": "全文已取得，正文锚点未定位",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [
+      11
+    ],
+    "body_hits": 0
+  },
+  {
+    "id": "E18",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4412930131",
+    "rank": 14,
+    "title": "(Perhaps) Beyond Human Translation: Harnessing Multi-Agent Collaboration for Translating Ultra-Long Literary Texts",
+    "date": "2025-07-29",
+    "link": "https://doi.org/10.1162/tacl.a.25",
+    "version": "https://arxiv.org/pdf/2405.11804",
+    "authors": [
+      "Minghao Wu",
+      "Jiahao Xu",
+      "Yulin Yuan",
+      "Gholamreza Haffari",
+      "Longyue Wan",
+      "Weihua Luo",
+      "Kaifu Zhang"
+    ],
+    "honors": [],
+    "status": "全文已取得，正文锚点未定位",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [
+      14
+    ],
+    "body_hits": 0
+  },
+  {
+    "id": "E19",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4411113160",
+    "rank": 15,
+    "title": "TEaR: Improving LLM-based Machine Translation with Systematic Self-Refinement",
+    "date": "2025-01-01",
+    "link": "https://doi.org/10.18653/v1/2025.findings-naacl.218",
+    "version": "https://aclanthology.org/2025.findings-naacl.218.pdf",
+    "authors": [
+      "Zhaopeng Feng",
+      "Yan Zhang",
+      "Hao Li",
+      "Bei Wu",
+      "Jiayu Liao",
+      "Wenqiang Liu",
+      "Jun Lang",
+      "Yang Feng",
+      "Jian Wu",
+      "Zuozhu Liu"
+    ],
+    "honors": [],
+    "status": "全文已取得，正文锚点未定位",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [
+      6
+    ],
+    "body_hits": 0
+  },
+  {
+    "id": "E20",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4402671946",
+    "rank": 17,
+    "title": "Can Watermarks Survive Translation? On the Cross-lingual Consistency of Text Watermark for Large Language Models",
+    "date": "2024-01-01",
+    "link": "https://doi.org/10.18653/v1/2024.acl-long.226",
+    "version": "https://aclanthology.org/2024.acl-long.226.pdf",
+    "authors": [
+      "Zhiwei He",
+      "Binglin Zhou",
+      "Hongkun Hao",
+      "Aiwei Liu",
+      "Xing Wang",
+      "Zhaopeng Tu",
+      "Zhuosheng Zhang",
+      "Rui Wang"
+    ],
+    "honors": [],
+    "status": "全文已取得，正文锚点未定位",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [],
+    "body_hits": 0
+  },
+  {
+    "id": "E21",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4404781896",
+    "rank": 19,
+    "title": "Translating Step-by-Step: Decomposing the Translation Process for Improved Translation Quality of Long-Form Texts",
+    "date": "2024-01-01",
+    "link": "https://doi.org/10.18653/v1/2024.wmt-1.123",
+    "version": "https://aclanthology.org/2024.wmt-1.123.pdf",
+    "authors": [
+      "Eleftheria Briakou",
+      "Jiaming Luo",
+      "Colin Cherry",
+      "Markus Freitag"
+    ],
+    "honors": [],
+    "status": "正文锚点已定位，文末映射待核",
+    "intent": "用途待核",
+    "hits": [
+      {
+        "intent": "实验基线",
+        "page": 7,
+        "quote": "representative of the first class, we compare against MAPS (He et al., 2023). This baseline employs an LLM"
+      },
+      {
+        "intent": "实验基线",
+        "page": 7,
+        "quote": "the final reference-based MetricX-23, creating an advantage for MAPS . For the second class of baselines, we consider"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 7,
+        "quote": "focus our comparisons on EN-DE, EN-JA, EN-ZH, as MAPS requires in-context demonstrations that were made available only for"
+      }
+    ],
+    "reference_pages": [],
+    "body_hits": 8
+  },
+  {
+    "id": "E22",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4403826725",
+    "rank": 20,
+    "title": "Recent Advances in Interactive Machine Translation With Large Language Models",
+    "date": "2024-01-01",
+    "link": "https://doi.org/10.1109/access.2024.3487352",
+    "version": "https://ieeexplore.ieee.org/ielx8/6287639/10380310/10737082.pdf?arnumber=10737082",
+    "authors": [
+      "Yanshu Wang",
+      "Jinyi Zhang",
+      "Tianrong Shi",
+      "Dashuai Deng",
+      "Ye Tian",
+      "Tadahiro Matsumoto"
+    ],
+    "honors": [],
+    "status": "已核对正文与文末条目",
+    "intent": "介绍或用途待核",
+    "hits": [
+      {
+        "intent": "介绍或用途待核",
+        "page": 7,
+        "quote": "very effective. He et al. [46] introduced the MAPS framework to enhance the translation capabilities of LLMs by"
+      },
+      {
+        "intent": "介绍或用途待核",
+        "page": 7,
+        "quote": "translation capabilities of LLMs by mimicking human-like strategies. MAPS analyzes source sentences to extract keywords, topics, and demonstrations"
+      }
+    ],
+    "reference_pages": [
+      27
+    ],
+    "body_hits": 2
+  },
+  {
+    "id": "E23",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4402671875",
+    "rank": 5,
+    "title": "Navigate through Enigmatic Labyrinth A Survey of Chain of Thought Reasoning: Advances, Frontiers and Future",
+    "date": "2024-01-01",
+    "link": "https://doi.org/10.18653/v1/2024.acl-long.65",
+    "version": "https://aclanthology.org/2024.acl-long.65.pdf",
+    "authors": [
+      "Zheng Chu",
+      "Jingchang Chen",
+      "Qianglong Chen",
+      "Weijiang Yu",
+      "Tao He",
+      "Haotian Wang",
+      "Weihua Peng",
+      "Ming Liu",
+      "Bing Qin",
+      "Ting Liu"
+    ],
+    "honors": [],
+    "status": "全文已取得，正文锚点未定位",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [
+      13
+    ],
+    "body_hits": 0
+  },
+  {
+    "id": "E24",
+    "target": "W4392616472",
+    "citing_id": "https://openalex.org/W4387355871",
+    "rank": 8,
+    "title": "Large Language Models as Analogical Reasoners",
+    "date": "2024-05-31",
+    "link": "https://doi.org/10.48550/arxiv.2310.01714",
+    "version": "https://proceedings.iclr.cc/paper_files/paper/2024/file/4990dad2c1696224de42573d0222554a-Paper-Conference.pdf",
+    "authors": [
+      "Michihiro Yasunaga",
+      "Xinyun Chen",
+      "Yujia Li",
+      "Panupong Pasupat",
+      "Jure Leskovec",
+      "Percy Liang",
+      "Ed H.",
+      "Denny Zhou"
+    ],
+    "honors": [],
+    "status": "全文已取得，正文锚点未定位",
+    "intent": "用途未知",
+    "hits": [],
+    "reference_pages": [],
+    "body_hits": 0
+  }
+]
