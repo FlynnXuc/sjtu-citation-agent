@@ -1,0 +1,222 @@
+[
+  {
+    "id": "E09",
+    "page": 6,
+    "label": "数据复用",
+    "reason": "强化学习微调阶段混合来自 Search-R1 与 DeepMath 的问答样本。",
+    "quote": "we mix data from Search-R1 (Jin et al., 2025) and DeepMath",
+    "link": "https://proceedings.iclr.cc/paper_files/paper/2026/file/52c4a736cd63b3c7bf52011a1f66f3f6-Paper-Conference.pdf#page=6",
+    "title": "In-the-Flow Agentic System Optimization for Effective Planning and Tool Use",
+    "original": "数据复用"
+  },
+  {
+    "id": "E01",
+    "page": 48,
+    "label": "实验中的数据资源",
+    "reason": "附录把 DeepMath-103K 列为数学问题源，数据源单项结果见 PDF 第 66 页。该项支持数据源实验，最终训练集的实际占比需另证。",
+    "quote": "DeepMath-103K (Number of Questions: 95.9K)",
+    "link": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b010241b9f1cdfc7d4c392db899cef86-Paper-Conference.pdf#page=48",
+    "title": "OpenThoughts: Data Recipes for Reasoning Models",
+    "original": "正面描述"
+  },
+  {
+    "id": "E02",
+    "page": 13,
+    "label": "数据复用",
+    "reason": "对比实验使用去重后的 DeepMath 子集作为提示来源，PDF 第 29 页 C.3 说明去重。",
+    "quote": "a subset of DeepMath",
+    "link": "https://arxiv.org/pdf/2604.13016#page=13",
+    "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+    "original": "数据复用"
+  },
+  {
+    "id": "E04",
+    "page": 6,
+    "label": "数据复用",
+    "reason": "按难度筛选 DeepMath 数学样本用于训练。",
+    "quote": "We filter the DeepMath",
+    "link": "https://arxiv.org/pdf/2602.12125#page=6",
+    "title": "Learning beyond Teacher: Generalized On-Policy Distillation with Reward Extrapolation",
+    "original": "数据复用"
+  },
+  {
+    "id": "E06",
+    "page": 8,
+    "label": "数据复用",
+    "reason": "实验设置从 DeepMath-103K 取数学域训练数据。",
+    "quote": "Math domain: DeepMath-103K",
+    "link": "https://arxiv.org/pdf/2506.06122#page=8",
+    "title": "Reinforcement Learning Optimization for Large-Scale Learning: An Efficient and User-Friendly Scaling Library",
+    "original": "数据复用"
+  },
+  {
+    "id": "E07",
+    "page": 11,
+    "label": "数据复用",
+    "reason": "附录 A.1 列出收集约 0.9k 个问题以训练数学工具使用。",
+    "quote": "We collect 0.9k problems from the DeepMath dataset",
+    "link": "https://arxiv.org/pdf/2510.21618#page=11",
+    "title": "DeepAgent: A General Reasoning Agent with Scalable Toolsets",
+    "original": "数据复用"
+  },
+  {
+    "id": "E08",
+    "page": 6,
+    "label": "数据复用",
+    "reason": "研究团队从 DeepMath-103K 随机抽取 33,000 条作为训练数据。",
+    "quote": "randomly sample a subset of 33,000 data points",
+    "link": "https://arxiv.org/pdf/2605.06614#page=6",
+    "title": "SkillOS: Learning Skill Curation for Self-Evolving Agents",
+    "original": "数据复用"
+  },
+  {
+    "id": "E03",
+    "page": 39,
+    "label": "综述性正面描述",
+    "reason": "综述对一组可验证资源的解题轨迹给出正面描述。其表述覆盖多个数据集，评价归于综述作者团队。",
+    "quote": "deliver reliable solution trajectories",
+    "link": "https://arxiv.org/pdf/2509.08827#page=39",
+    "title": "A Survey of Reinforcement Learning for Large Reasoning Models",
+    "original": "介绍或用途待核"
+  },
+  {
+    "id": "E13",
+    "page": 4,
+    "label": "实验基线，同作者组",
+    "reason": "将 MAPS 用作常规机器翻译任务的对照。第 5 页表 1 给出对比。王瑞同时参与两篇论文。",
+    "quote": "Rerank and MAPS for Common MT",
+    "link": "https://aclanthology.org/2024.emnlp-main.992.pdf#page=4",
+    "title": "Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+    "original": "用途待核"
+  },
+  {
+    "id": "E14",
+    "page": 21,
+    "label": "综述介绍",
+    "reason": "在多语言提示部分介绍 MAPS 的流程，无独立执行证据。",
+    "quote": "Multi-Aspect Prompting and Selection",
+    "link": "https://arxiv.org/pdf/2406.06608#page=21",
+    "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques",
+    "original": "用途待核"
+  },
+  {
+    "id": "E16",
+    "page": 4,
+    "label": "综述分类",
+    "reason": "在多语言大模型综述图 4 将 MAPS 放入方法分类，不能从分类图推导实验采用。",
+    "quote": "MAPS (He et al., 2023b)",
+    "link": "https://arxiv.org/pdf/2404.04925#page=4",
+    "title": "A survey of multilingual large language models",
+    "original": "用途待核"
+  },
+  {
+    "id": "E21",
+    "page": 7,
+    "label": "外部团队实验基线",
+    "reason": "Google 团队将 MAPS 用作英德、英日、英中长文本翻译对照（第 7 页 Conditions 段及表 3）。最终校对阶段在这三个方向显著优于 MAPS。",
+    "quote": "we compare against MAPS",
+    "link": "https://aclanthology.org/2024.wmt-1.123.pdf#page=7",
+    "title": "Translating Step-by-Step: Decomposing the Translation Process for Improved Translation Quality of Long-Form Texts",
+    "original": "用途待核"
+  },
+  {
+    "id": "E18",
+    "page": 8,
+    "label": "质量估计相关论述",
+    "reason": "作者把前人研究用于说明无参考质量估计的讨论。该文自己的 MHP 评估方案没有据此被认定为 MAPS 采用。",
+    "quote": "estimating translation quality",
+    "link": "https://arxiv.org/pdf/2405.11804#page=8",
+    "title": "(Perhaps) Beyond Human Translation: Harnessing Multi-Agent Collaboration for Translating Ultra-Long Literary Texts",
+    "original": "用途未知"
+  },
+  {
+    "id": "E19",
+    "page": 1,
+    "label": "背景性提及",
+    "reason": "引言把 He 等列为大模型翻译发展的多个例子。该处没有说明 TEaR 执行 MAPS。",
+    "quote": "LLM-based machine translation systems",
+    "link": "https://aclanthology.org/2025.findings-naacl.218.pdf#page=1",
+    "title": "TEaR: Improving LLM-based Machine Translation with Systematic Self-Refinement",
+    "original": "用途未知"
+  },
+  {
+    "id": "E17",
+    "page": 3,
+    "label": "背景性提及",
+    "reason": "综述借多个文献说明文档级翻译的研究进展。该处未显示作者直接采用 MAPS。",
+    "quote": "advancing the field of document-",
+    "link": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.120.pdf#page=3",
+    "title": "A Paradigm Shift: The Future of Machine Translation Lies with Large Language Models",
+    "original": "用途未知"
+  },
+  {
+    "id": "E11",
+    "page": 7,
+    "label": "衍生模型基线，纠正数据复用误判",
+    "reason": "这里比较的是 DeepMath-1.5B 模型，在 AIME-25 上对照样本效率。原系统把模型名当作数据集，并从图表附近的词识别为数据复用。",
+    "quote": "and DeepMath-1.5B",
+    "link": "https://arxiv.org/pdf/2603.11137#page=7",
+    "title": "Scaling Reasoning Efficiently via Relaxed On-Policy Distillation",
+    "original": "数据复用"
+  },
+  {
+    "id": "E10",
+    "page": 5,
+    "label": "衍生模型评测",
+    "reason": "论文评测 DeepMath-Zero 等强化学习模型的幻觉倾向。讨论针对模型表现。",
+    "quote": "including MiMO- 7B-RL-Zero [31], DeepMath-Zero [12]",
+    "link": "https://arxiv.org/pdf/2505.23646#page=5",
+    "title": "Are Reasoning Models More Prone to Hallucination?",
+    "original": "用途未知"
+  },
+  {
+    "id": "E12",
+    "page": 5,
+    "label": "方法借鉴",
+    "reason": "MegaScience 与其他工作共同参考 DeepMath 的数据去污染方法，正文明确说明遵循相关工作。系统只找数据集名，漏掉了作者年份形式。",
+    "quote": "follow the approach of Toshniwal et al. (2024) and He et al. (2025)",
+    "link": "https://arxiv.org/pdf/2507.16812#page=5",
+    "title": "MegaScience: Pushing the Frontiers of Post-Training Datasets for Science Reasoning",
+    "original": "用途未知"
+  },
+  {
+    "id": "E22",
+    "page": 7,
+    "label": "方法介绍",
+    "reason": "综述解释 MAPS 的来源与过程。在后续研究本身采用的证据中未计入。",
+    "quote": "introduced the MAPS framework",
+    "link": "https://ieeexplore.ieee.org/ielx8/6287639/10380310/10737082.pdf?arnumber=10737082#page=7",
+    "title": "Recent Advances in Interactive Machine Translation With Large Language Models",
+    "original": "介绍或用途待核"
+  },
+  {
+    "id": "E23",
+    "page": 27,
+    "label": "综述介绍",
+    "reason": "补看附录后找到以作者和年份标注的机器翻译用例，未见该综述运行 MAPS 的声明。",
+    "quote": "such as machine translation (He et al., 2023b)",
+    "link": "https://aclanthology.org/2024.acl-long.65.pdf#page=27",
+    "title": "Navigate through Enigmatic Labyrinth A Survey of Chain of Thought Reasoning: Advances, Frontiers and Future",
+    "original": "用途未知"
+  },
+  {
+    "id": "E24",
+    "page": 2,
+    "label": "背景性并列引用",
+    "reason": "第 2 页举例说明自生成提示先例，书目第 12 页对应原作。共同作者 Percy Liang 见 Stanford 主页。",
+    "quote": "self-generation in LLM prompting",
+    "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/4990dad2c1696224de42573d0222554a-Paper-Conference.pdf#page=2",
+    "title": "Large Language Models as Analogical Reasoners",
+    "original": "用途未知"
+  },
+  {
+    "id": "E05",
+    "page": 9,
+    "label": "相关工作介绍",
+    "reason": "第 9 页把 He 等（2025）列为来自较大模型蒸馏的研究之一，书目第 10 页对齐。此处未报告使用目标数据训练。",
+    "quote": "distillation from larger models",
+    "link": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/jin26e/jin26e.pdf#page=9",
+    "title": "Entropy-Aware On-Policy Distillation of Language Models",
+    "original": "用途未知"
+  }
+]
